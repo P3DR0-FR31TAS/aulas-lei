@@ -1,0 +1,23 @@
+# VS Code e JetBrains
+.vscode/
+.idea/
+*.iml
+
+# Java & Gradle
+.gradle/
+build/
+out/
+bin/
+*.class
+*.jar
+*.log
+
+# C
+*.o
+*.obj
+*.out
+a.out
+
+# Sistema Operativo
+.DS_Store
+Thumbs.db
