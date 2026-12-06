@@ -24,6 +24,5 @@ int main(void)
     
     printf("O total e de: %.2f euros", total);
 
-
 	return 0;
 }
