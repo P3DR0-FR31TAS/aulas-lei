@@ -1,34 +1,38 @@
 #include <stdio.h>
 
+#define ARRAY_SIZE 10 // CONSTANTE
+
 int main(void) {
 
-  const int array_size = 10;
-  int array[array_size];
-  int primo = 1;
-
-  for (int i = 0; i < array_size; i++)
+  int array[ARRAY_SIZE];
+  int encontrados = 0;
+  int num = 2;
+  
+  while (encontrados < ARRAY_SIZE)
   {
-    for (int j = 2; j < i; j++)
-    {
-      primo = 1;
+    int primo = 1;
 
-      if (i % j == 0)
+    for (int j = 2; j < num; j++)
+    {
+      if (num % j == 0)
       {
         primo = 0;
         break;
       }
     }
 
-    if (primo == 1)
-    {
-      array[i] = i; 
+    if(primo == 1)
+      {
+        array[encontrados] = num;
+        encontrados++;
+      }
 
-    }
+      num++;
   }
-
-  for (int i = 0; i < array_size; i++)
+  
+  for (int i = 0; i < ARRAY_SIZE; i++)
   {
-    printf("%d - \n", array[i]);
+    printf("%d - ", array[i]);
   }
 
   return 0;
