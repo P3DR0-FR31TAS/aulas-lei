@@ -59,22 +59,23 @@ typedef struct
 } Biblioteca;
 
 // INSERIR
-void inserirLivro(Biblioteca *bib);
+void inserirLivro(Biblioteca* b);
 
 // LISTAR
-void listarLivros(Biblioteca bib);
-void listarAutores(Biblioteca bib);
-void listarAutores(Biblioteca bib);
-void listarEditoras(Biblioteca bib);
+void listarLivros(Biblioteca b);
+void listarAutores(Biblioteca b);
+void listarEditoras(Biblioteca b);
 
 // LEITURA
-void lerLivro(Livro *l);
-void lerAutor(Autor *l);
-void lerEditora(Editora *l);
+void lerLivro(Livro* l);
+void lerAutor(Autor* a);
+void lerEditora(Editora* e);
+void lerData(Data* d);
 
 // IMPRIMIR
 void imprimirLivro(Livro l);
 void imprimirAutor(Autor a);
 void imprimirEditora(Editora e);
+void imprimirTipo(Tipo t);
 
 #endif
